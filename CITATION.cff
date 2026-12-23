@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Noise-dependent precision for Tikhonov regularization: code and results"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Awawdeh
+    given-names: Fadi
+    affiliation: "Department of Mathematics, The Hashemite University, Zarqa, Jordan"
+    orcid: "https://orcid.org/0000-0003-1902-7177"
